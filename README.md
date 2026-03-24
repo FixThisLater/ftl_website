@@ -1,0 +1,3 @@
+# FTL Website
+
+Source code & CI for fixthislater.com. The "www" subfolder contains everything that needs to be on the server at "/srv/www/fixthislater.com", and the flake contains just an app that simply runs `rsync` to sync the server folder with the local one. The rest of the work of hosting the site & maintaining the server are done by the [ftl_hcloud_config](https://github.com/FixThisLater/ftl_hcloud_config) and [ftl_server_config](https://github.com/FixThisLater/ftl_server_config) repos.
