@@ -6,10 +6,12 @@
   };
 
   outputs = { nixpkgs, flake-utils, ... }:
+    let
+      domain = "fixthislater.com";
+    in
     flake-utils.lib.eachDefaultSystem (system:
     let
       pkgs = import nixpkgs { inherit system; };
-      domain = "fixthislater.com";
     in {
       apps.default = {
         type = "app";
